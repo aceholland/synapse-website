@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-plus-jakarta), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+  
+  --color-void-black: #0B0B14;
+  --color-synapse-violet: #6C5CE7;
+  --color-spark-mint: #00F5D4;
+  --color-signal-yellow: #FFD60A;
+  --color-cloud-white: #F7F7FC;
+  
+  --radius-bento: 18px;
+}
+
+:root {
+  --background: #0B0B14;
+  --foreground: #F7F7FC;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B14;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(108, 92, 231, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(108, 92, 231, 0.6);
+}
+
+/* Custom Utilities & Glow Shadows */
+.glow-text-violet {
+  text-shadow: 0 0 20px rgba(108, 92, 231, 0.4);
+}
+
+.glow-text-mint {
+  text-shadow: 0 0 20px rgba(0, 245, 212, 0.4);
+}
+
+.shadow-glow-violet {
+  box-shadow: 0 4px 30px rgba(108, 92, 231, 0.1), 0 0 20px rgba(108, 92, 231, 0.05);
+}
+
+.shadow-glow-mint {
+  box-shadow: 0 4px 30px rgba(0, 245, 212, 0.1), 0 0 20px rgba(0, 245, 212, 0.05);
+}
+
+/* Glassmorphism base */
+.glass-panel {
+  background: rgba(20, 20, 32, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(108, 92, 231, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glass-panel:hover {
+  border-color: rgba(108, 92, 231, 0.25);
+  background: rgba(22, 22, 38, 0.7);
+}
+
+/* Neural Background Glows */
+.neural-radial-1 {
+  background: radial-gradient(circle at 10% 20%, rgba(108, 92, 231, 0.08) 0%, transparent 40%);
+}
+
+.neural-radial-2 {
+  background: radial-gradient(circle at 90% 80%, rgba(0, 245, 212, 0.05) 0%, transparent 40%);
+}
+
+.neural-radial-3 {
+  background: radial-gradient(circle at 50% 50%, rgba(108, 92, 231, 0.06) 0%, transparent 50%);
+}
+
+/* Asymmetric bento grid cells */
+.bento-card {
+  background: rgba(20, 20, 32, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(108, 92, 231, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  border-radius: 18px;
+  padding: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.bento-card:hover {
+  border-color: rgba(108, 92, 231, 0.3);
+  background: rgba(22, 22, 38, 0.7);
+}
+
+/* Selection highlight styling */
+::selection {
+  background: rgba(108, 92, 231, 0.3);
+  color: #00F5D4;
+}
